@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <<link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<main class="game">
+
+    <header>
+        <h1>Rock Paper Scissors</h1>
+        <p>Prêt à relever le défi ? 🎮</p>
+    </header>
+
+    <section class="scoreboard">
+        <div>
+            <h3>Vous</h3>
+            <p id="playerScore">0</p>
+        </div>
+
+        <span>VS</span>
+
+        <div>
+            <h3>Ordinateur</h3>
+            <p id="computerScore">0</p>
+        </div>
+    </section>
+
+    <section class="choices">
+        <h2>Faites votre choix !</h2>
+
+        <div class="buttons">
+            <button class="choice" data-choice="rock">
+                ✊
+                <span>Pierre</span>
+            </button>
+
+            <button class="choice" data-choice="paper">
+                ✋
+                <span>Feuille</span>
+            </button>
+
+            <button class="choice" data-choice="scissors">
+                ✌️
+                <span>Ciseaux</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="result-box">
+        <p id="playerChoice">Votre choix : ?</p>
+        <p id="computerChoice">Choix de l'ordinateur : ?</p>
+
+        <h2 id="result">Que le meilleur gagne !</h2>
+    </section>
+
+    <section class="history">
+        <h3>Historique des manches</h3>
+        <ul id="historyList"></ul>
+    </section>
+
+    <button id="resetBtn">Rejouer / Réinitialiser</button>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

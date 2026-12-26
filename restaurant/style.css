@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf7ef;
+    color: #243d31;
+    line-height: 1.6;
+}
+
+header {
+    background: #19382b;
+    padding: 20px 8%;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+#menuBtn {
+    display: none;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+.hero {
+    min-height: 65vh;
+    background: linear-gradient(#0008, #0008),
+                url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: #e5c47c;
+}
+
+.btn {
+    display: inline-block;
+    background: #b68b43;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+section:not(.hero) {
+    padding: 65px 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.dishes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dish {
+    background: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    transition: transform 0.3s;
+    box-shadow: 0 5px 15px #00000010;
+}
+
+.dish:hover {
+    transform: translateY(-8px);
+}
+
+.food {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.dish strong {
+    color: #a77830;
+}
+
+#apropos {
+    text-align: center;
+    background: #eee9dc;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+footer {
+    background: #19382b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .dishes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 450px) {
+    .dishes {
+        grid-template-columns: 1fr;
+    }
+}
